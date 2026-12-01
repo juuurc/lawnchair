@@ -30,7 +30,8 @@
 
     <application
         android:name="app.lawnchair.LawnchairApp"
-	android:directBootAware="true"
+        android:appComponentFactory="app.lawnchair.LawnchairComponentFactory"
+        tools:replace="android:appComponentFactory"
         android:backupAgent="com.android.launcher3.LauncherBackupAgent"
         android:fullBackupOnly="true"
         android:fullBackupContent="@xml/backupscheme"
@@ -49,6 +50,7 @@
         -->
         <activity
             android:name="app.lawnchair.LawnchairLauncher"
+            android:directBootAware="true"
             android:launchMode="singleTask"
             android:clearTaskOnLaunch="true"
             android:stateNotNeeded="true"
